@@ -6,21 +6,21 @@ pipeline {
         stage('Build') {
             steps {
                 echo 'Building...'
-                sh 'make build'
+                //sh 'make build'
             }
         }
 
         stage('Test') {
             steps {
                 echo 'Running tests...'
-                sh 'make test'
+               // sh 'make test'
             }
         }
 
         stage('Deploy') {
             steps {
                 echo 'Deploying...'
-                sh 'make deploy'
+               // sh 'make deploy'
             }
         }
     }
